@@ -6,6 +6,14 @@ Ver aviões para lá do alcance do EuroScope.
 
 ![Traffic Beyond Range](images/traffic-beyond-range.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Traffic-Beyond-Range-Setup.exe`](download/Traffic-Beyond-Range-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Traffic-Beyond-Range.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRTRF 315` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 O **Traffic Beyond Range** desenha os aviões que estão fora do alcance da tua ligação, com os dados públicos da rede.
