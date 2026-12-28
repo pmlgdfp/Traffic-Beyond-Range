@@ -2,13 +2,15 @@
 
 Ver aviões para lá do alcance do EuroScope.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Traffic-Beyond-Range-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest) · [Manual em PDF](manual/Traffic-Beyond-Range-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Traffic-Beyond-Range/total?label=downloads)
 
 ![Traffic Beyond Range](images/traffic-beyond-range.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Traffic-Beyond-Range-Quick.exe`](download/Traffic-Beyond-Range-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Traffic-Beyond-Range-Quick.exe`](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest/download/Traffic-Beyond-Range-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRTRF 315` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -32,14 +34,14 @@ O **Traffic Beyond Range** desenha os aviões que estão fora do alcance da tua 
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Traffic-Beyond-Range-Quick.exe`](download/Traffic-Beyond-Range-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Traffic-Beyond-Range-Setup.exe`](download/Traffic-Beyond-Range-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Traffic-Beyond-Range.zip`](download/Traffic-Beyond-Range.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Traffic-Beyond-Range.dll`](download/Traffic-Beyond-Range.dll?raw=true) | Só o plugin. |
+| [`Traffic-Beyond-Range-Quick.exe`](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest/download/Traffic-Beyond-Range-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Traffic-Beyond-Range-Setup.exe`](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest/download/Traffic-Beyond-Range-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Traffic-Beyond-Range.zip`](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest/download/Traffic-Beyond-Range.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Traffic-Beyond-Range.dll`](https://github.com/pmlgdfp/Traffic-Beyond-Range/releases/latest/download/Traffic-Beyond-Range.dll) | Só o plugin. |
 
 ### Rápido
 
